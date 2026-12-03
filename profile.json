@@ -127,15 +127,11 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/SanoSenpay"
       },
       {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "icon": "brand:firefoxbrowser",
+        "url": "https://addons.mozilla.org/ru/firefox/user/19858894/"
       }
     ],
     "variant": "chip",
