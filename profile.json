@@ -24,9 +24,9 @@
     "stack"
   ],
   "hero": {
-    "greeting": "привет, я",
+    "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "",
+    "subtitle": "I build interfaces and small useful tools.",
     "typing": false,
     "avatarShape": "pill",
     "chips": [
@@ -36,7 +36,7 @@
       },
       {
         "icon": "code",
-        "label": " HTML/CSS • Javascript"
+        "label": "TypeScript · Python"
       }
     ]
   },
@@ -100,14 +100,9 @@
     "source": "manual",
     "repos": [
       "Foxen",
-      "FoxenDesktop"
+      "Noctilun"
     ],
-    "overrides": {
-      "FoxenDesktop": {
-        "text": "Удобное десктопное приложение под Windows для управления Funpay.",
-        "shape": "cookie"
-      }
-    },
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -132,11 +127,15 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/SanoSenpay"
+        "url": "https://t.me/"
       },
       {
-        "icon": "brand:gmail",
-        "url": "mailto:sanosenpay@gmail.com"
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
       }
     ],
     "variant": "chip",
@@ -148,7 +147,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://web.foxen.site",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
@@ -157,7 +156,6 @@
         "url": "",
         "style": "tonal"
       }
-    ],
-    "card": false
+    ]
   }
 }
