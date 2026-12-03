@@ -1,21 +1,33 @@
 {
- "key": "5487564a",
- "stars": 14,
- "contributions": 96,
- "repos": 5,
+ "key": "32207205",
+ "stars": 17,
+ "contributions": 101,
+ "repos": 6,
  "followers": 4,
  "languages": [
   [
    "JavaScript",
-   4254993
+   4279653
   ],
   [
    "CSS",
-   1018898
+   1048816
+  ],
+  [
+   "Svelte",
+   974210
+  ],
+  [
+   "Rust",
+   888851
+  ],
+  [
+   "TypeScript",
+   275800
   ],
   [
    "HTML",
-   44213
+   52486
   ]
  ],
  "days": [
@@ -115,7 +127,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 3,
     "today": true
    },
@@ -124,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [
@@ -156,6 +168,21 @@
     "fp",
     "funpay",
     "funpaybot"
+   ]
+  },
+  {
+   "name": "Noctilun",
+   "url": "https://github.com/SanoSenpay/Noctilun",
+   "text": "Noctilun — это настольное приложение для продавцов и активных пользователей площадки FunPay.",
+   "fork": false,
+   "stars": 3,
+   "language": "Svelte",
+   "topics": [
+    "funpay",
+    "funpay-client",
+    "funpaybot",
+    "funpay-desktop",
+    "noctilun"
    ]
   },
   {
