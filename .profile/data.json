@@ -1,5 +1,5 @@
 {
- "key": "dd8ed2ed",
+ "key": "ddba340c",
  "stars": 18,
  "contributions": 111,
  "repos": 6,
@@ -109,9 +109,13 @@
    {
     "c": 6,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
